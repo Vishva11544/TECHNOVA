@@ -48,7 +48,9 @@ def chat():
     except Exception as e:
         print(f"Error: {e}")
         return jsonify({"reply": "Sorry, something went wrong. Please try again."}), 500
-
+@app.route("/")
+def home():
+    return "TECHNOVA AI backend is running!", 200
 
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 10000))
