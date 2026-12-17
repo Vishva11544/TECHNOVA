@@ -184,7 +184,7 @@ async function sendMessage() {
     showTypingIndicator();
 
     try {
-        const response = await fetch("http://127.0.0.1:5000/chat", {
+        const response = await fetch("https://technova-1ijp.onrender.com", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ message: message })
