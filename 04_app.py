@@ -46,7 +46,9 @@ def chat():
         return jsonify({"reply": reply})
 
     except Exception as e:
-        print(f"Error: {e}")
+        import traceback
+        print(f"Error: {e}", flush=True)
+        traceback.print_exc()
         return jsonify({"reply": "Sorry, something went wrong. Please try again."}), 500
 @app.route("/")
 def home():
