@@ -11,7 +11,7 @@ app = Flask(__name__)
 CORS(app)
 
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
-MODEL_NAME = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+MODEL_NAME = MODEL_NAME = "openai/gpt-oss-20b"
 
 SYSTEM_PROMPT = (
     "You are TECHNOVA AI, a helpful assistant for the TECHNOVA website. "
